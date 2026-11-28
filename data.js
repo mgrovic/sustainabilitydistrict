@@ -56,7 +56,7 @@ window.DASHBOARD_DATA = {
   growthTargetsTitle: "Growth Targets",
   growthTargets: [
     { label: "GDS-Index score", current: 59.76, target: 90 },
-    { label: "District members", current: 91, target: 100 },
+    { label: "District members", current: 76, target: 100 },
     { label: "DEI fellows", current: 0, target: 0 }
   ],
   events: [
@@ -74,11 +74,6 @@ window.DASHBOARD_DATA = {
       "name": "AC Hotel Washington DC Capitol Hill Navy Yard",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/ac-hotel-washington-dc-capitol-hill"
-    },
-    {
-      "name": "Access - Washington D.C.",
-      "category": "Sustainability District member",
-      "website": "https://washington.org/meetings/find-dc-listings/access-dmc"
     },
     {
       "name": "AGU Conference Center",
@@ -126,11 +121,6 @@ window.DASHBOARD_DATA = {
       "website": "https://washington.org/meetings/find-dc-listings/canopy-washington-dc-wharf"
     },
     {
-      "name": "Capital Hilton",
-      "category": "Sustainability District member",
-      "website": "https://washington.org/meetings/find-dc-listings/capital-hilton"
-    },
-    {
       "name": "Capital Turnaround",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/capital-turnaround"
@@ -144,11 +134,6 @@ window.DASHBOARD_DATA = {
       "name": "Chopt Creative Salad Co.",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/chopt-creative-salad-co"
-    },
-    {
-      "name": "City Cruises",
-      "category": "Sustainability District member",
-      "website": "https://washington.org/meetings/find-dc-listings/hornblower-cruises-events"
     },
     {
       "name": "Cohera",
@@ -241,11 +226,6 @@ window.DASHBOARD_DATA = {
       "website": "https://washington.org/meetings/find-dc-listings/hosts-dc-host-global-member"
     },
     {
-      "name": "Hotel Hive",
-      "category": "Sustainability District member",
-      "website": "https://washington.org/meetings/find-dc-listings/hotel-hive"
-    },
-    {
       "name": "Hotel Madera",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/hotel-madera"
@@ -254,11 +234,6 @@ window.DASHBOARD_DATA = {
       "name": "Hyatt House Washington, D.C./The Wharf",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/hyatt-house-washington-dcthe-wharf"
-    },
-    {
-      "name": "Hyatt Regency Crystal City at Reagan National Airport",
-      "category": "Sustainability District member",
-      "website": "https://washington.org/meetings/find-dc-listings/hyatt-regency-crystal-city-reagan-national-airport"
     },
     {
       "name": "Hyatt Regency Washington On Capitol Hill",
@@ -276,21 +251,6 @@ window.DASHBOARD_DATA = {
       "website": "https://washington.org/meetings/find-dc-listings/jw-marriott-washington-dc"
     },
     {
-      "name": "Kimpton George Hotel",
-      "category": "Sustainability District member",
-      "website": "https://washington.org/meetings/find-dc-listings/kimpton-george-hotel"
-    },
-    {
-      "name": "Kimpton Hotel Monaco Washington DC",
-      "category": "Sustainability District member",
-      "website": "https://washington.org/meetings/find-dc-listings/kimpton-hotel-monaco-washington-dc"
-    },
-    {
-      "name": "Linder Global Events",
-      "category": "Sustainability District member",
-      "website": "https://washington.org/meetings/find-dc-listings/linder"
-    },
-    {
       "name": "Lost Generation Brewing Company",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/lost-generation-brewing-company"
@@ -299,11 +259,6 @@ window.DASHBOARD_DATA = {
       "name": "Lyle Hotel",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/lyle-hotel"
-    },
-    {
-      "name": "Marriott Marquis Washington, DC",
-      "category": "Sustainability District member",
-      "website": "https://washington.org/meetings/find-dc-listings/marriott-marquis-washington-dc"
     },
     {
       "name": "Merriweather Post Pavilion",
@@ -326,11 +281,6 @@ window.DASHBOARD_DATA = {
       "website": "https://washington.org/meetings/find-dc-listings/national-childrens-museum"
     },
     {
-      "name": "National Geographic Museum of Exploration",
-      "category": "Sustainability District member",
-      "website": "https://washington.org/meetings/find-dc-listings/national-geographic-museum"
-    },
-    {
       "name": "National Press Club",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/national-press-club"
@@ -339,11 +289,6 @@ window.DASHBOARD_DATA = {
       "name": "Nationals Park",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/nationals-park"
-    },
-    {
-      "name": "Old Town Trolley Tours",
-      "category": "Sustainability District member",
-      "website": "https://washington.org/meetings/find-dc-listings/old-town-trolley-tours"
     },
     {
       "name": "Omni Shoreham Hotel",
@@ -371,11 +316,6 @@ window.DASHBOARD_DATA = {
       "website": "https://washington.org/meetings/find-dc-listings/riggs-washington-dc"
     },
     {
-      "name": "Rocklands Barbeque and Grilling Company",
-      "category": "Sustainability District member",
-      "website": "https://washington.org/meetings/find-dc-listings/rocklands-barbeque-grilling-co-wisconsin-ave"
-    },
-    {
       "name": "Root & Stem",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/root-stem"
@@ -396,11 +336,6 @@ window.DASHBOARD_DATA = {
       "website": "https://washington.org/meetings/find-dc-listings/sofitel-washington-dc-lafayette-square"
     },
     {
-      "name": "Stratus Firm",
-      "category": "Sustainability District member",
-      "website": "https://washington.org/meetings/find-dc-listings/stratus-firm"
-    },
-    {
       "name": "Swingers, the crazy golf club - Dupont Circle",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/swingers-crazy-golf-club"
@@ -409,11 +344,6 @@ window.DASHBOARD_DATA = {
       "name": "Tanger National Harbor",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/tanger-outlets-national-harbor"
-    },
-    {
-      "name": "The Anthem",
-      "category": "Sustainability District member",
-      "website": "https://washington.org/meetings/find-dc-listings/anthem"
     },
     {
       "name": "The Catholic University of America Events & Conferences",
@@ -509,11 +439,6 @@ window.DASHBOARD_DATA = {
       "name": "Well Dunn Catering",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/well-dunn-catering"
-    },
-    {
-      "name": "Willard InterContinental Washington, D.C.",
-      "category": "Sustainability District member",
-      "website": "https://washington.org/meetings/find-dc-listings/willard-intercontinental-washington"
     },
     {
       "name": "Yours Truly DC, Vignette Collection",

@@ -56,7 +56,7 @@ window.DASHBOARD_DATA = {
   growthTargetsTitle: "Growth Targets",
   growthTargets: [
     { label: "GDS-Index score", current: 59.76, target: 90 },
-    { label: "District members", current: 75, target: 100 },
+    { label: "District members", current: 91, target: 100 },
     { label: "DEI fellows", current: 0, target: 0 }
   ],
   events: [
@@ -65,6 +65,11 @@ window.DASHBOARD_DATA = {
   ],
   members: [
   
+    {
+      "name": "11:Eleven Gallery",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/11eleven-gallery"
+    },
     {
       "name": "AC Hotel Washington DC Capitol Hill Navy Yard",
       "category": "Sustainability District member",
@@ -76,6 +81,11 @@ window.DASHBOARD_DATA = {
       "website": "https://washington.org/meetings/find-dc-listings/access-dmc"
     },
     {
+      "name": "AGU Conference Center",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/agu-conference-center"
+    },
+    {
       "name": "Ama",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/ama"
@@ -84,6 +94,16 @@ window.DASHBOARD_DATA = {
       "name": "Ambar Capitol Hill",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/ambar-capitol-hill"
+    },
+    {
+      "name": "Ambar-Shaw",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/ambar-shaw"
+    },
+    {
+      "name": "American Executive Transportation",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/american-executive-transportation"
     },
     {
       "name": "American University – University Conference and Guest Services",
@@ -166,6 +186,11 @@ window.DASHBOARD_DATA = {
       "website": "https://washington.org/meetings/find-dc-listings/embassy-suites-washington-dc-convention-center"
     },
     {
+      "name": "Fairmont Washington, DC, Georgetown",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/fairmont-washington-dc-georgetown"
+    },
+    {
       "name": "Fish Shop",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/fish-shop"
@@ -189,6 +214,11 @@ window.DASHBOARD_DATA = {
       "name": "Founding Farmers Fishers & Bakers",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/farmers-fishers-bakers"
+    },
+    {
+      "name": "Friends Meeting of Washington",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/friends-meeting-washington"
     },
     {
       "name": "Grand Hyatt Washington",
@@ -266,6 +296,11 @@ window.DASHBOARD_DATA = {
       "website": "https://washington.org/meetings/find-dc-listings/lost-generation-brewing-company"
     },
     {
+      "name": "Lyle Hotel",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/lyle-hotel"
+    },
+    {
       "name": "Marriott Marquis Washington, DC",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/marriott-marquis-washington-dc"
@@ -301,14 +336,29 @@ window.DASHBOARD_DATA = {
       "website": "https://washington.org/meetings/find-dc-listings/national-press-club"
     },
     {
+      "name": "Nationals Park",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/nationals-park"
+    },
+    {
       "name": "Old Town Trolley Tours",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/old-town-trolley-tours"
     },
     {
+      "name": "Omni Shoreham Hotel",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/omni-shoreham-hotel"
+    },
+    {
       "name": "Park Hyatt Washington, DC",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/park-hyatt-washington-dc"
+    },
+    {
+      "name": "PRA–Washington, D.C.",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/pra-washington-dc"
     },
     {
       "name": "RASA Mount Vernon",
@@ -329,6 +379,16 @@ window.DASHBOARD_DATA = {
       "name": "Root & Stem",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/root-stem"
+    },
+    {
+      "name": "Rosewood Washington, D.C.",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/rosewood-washington-dc"
+    },
+    {
+      "name": "Royal Sonesta Washington DC Dupont Circle",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/royal-sonesta-washington-dc-dupont-circle"
     },
     {
       "name": "Sofitel Washington DC Lafayette Square",
@@ -364,6 +424,11 @@ window.DASHBOARD_DATA = {
       "name": "The Darcy Hotel",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/darcy-hotel"
+    },
+    {
+      "name": "The Dupont Circle Hotel",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/dupont-circle-hotel"
     },
     {
       "name": "The Howard Theatre",
@@ -406,6 +471,11 @@ window.DASHBOARD_DATA = {
       "website": "https://washington.org/meetings/find-dc-listings/square"
     },
     {
+      "name": "Tom's Watch Bar Navy Yard",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/toms-watch-bar-navy-yard"
+    },
+    {
       "name": "TripZero: Housing for Sustainable Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/tripzero"
@@ -414,6 +484,11 @@ window.DASHBOARD_DATA = {
       "name": "Tudor Place Historic House & Garden",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/tudor-place-historic-house-garden"
+    },
+    {
+      "name": "USA Guided Tours",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/usa-guided-tours"
     },
     {
       "name": "Walter E. Washington Convention Center",
@@ -429,6 +504,11 @@ window.DASHBOARD_DATA = {
       "name": "Washington Marriott Capitol Hill",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/washington-marriott-capitol-hill"
+    },
+    {
+      "name": "Well Dunn Catering",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/well-dunn-catering"
     },
     {
       "name": "Willard InterContinental Washington, D.C.",

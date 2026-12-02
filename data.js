@@ -66,457 +66,457 @@ window.DASHBOARD_DATA = {
   members: [
   
     {
-      "name": "11:Eleven Gallery",
+      "name": "11:Eleven Gallery Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/11eleven-gallery"
     },
     {
-      "name": "AC Hotel Washington DC Capitol Hill Navy Yard",
+      "name": "AC Hotel Washington DC Capitol Hill Navy Yard Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/ac-hotel-washington-dc-capitol-hill"
     },
     {
-      "name": "Access - Washington D.C.",
+      "name": "Access - Washington D.C. Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/access-dmc"
     },
     {
-      "name": "AGU Conference Center",
+      "name": "AGU Conference Center Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/agu-conference-center"
     },
     {
-      "name": "Ama",
+      "name": "Ama Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/ama"
     },
     {
-      "name": "Ambar Capitol Hill",
+      "name": "Ambar Capitol Hill Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/ambar-capitol-hill"
     },
     {
-      "name": "Ambar-Shaw",
+      "name": "Ambar-Shaw Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/ambar-shaw"
     },
     {
-      "name": "American Executive Transportation",
+      "name": "American Executive Transportation Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/american-executive-transportation"
     },
     {
-      "name": "American University – University Conference and Guest Services",
+      "name": "American University – University Conference and Guest Services Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/american-university-university-conference-and-guest-services"
     },
     {
-      "name": "Arena Stage at the Mead Center for American Theater",
+      "name": "Arena Stage at the Mead Center for American Theater Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/arena-stage-mead-center-american-theater"
     },
     {
-      "name": "Black Broadway in Washington D.C.",
+      "name": "Black Broadway in Washington D.C. Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/black-broadway-washington-dc"
     },
     {
-      "name": "Canopy Washington DC The Wharf",
+      "name": "Canopy Washington DC The Wharf Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/canopy-washington-dc-wharf"
     },
     {
-      "name": "Capital Hilton",
+      "name": "Capital Hilton Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/capital-hilton"
     },
     {
-      "name": "Capital Turnaround",
+      "name": "Capital Turnaround Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/capital-turnaround"
     },
     {
-      "name": "Chaia",
+      "name": "Chaia Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/chaia"
     },
     {
-      "name": "Chopt Creative Salad Co.",
+      "name": "Chopt Creative Salad Co. Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/chopt-creative-salad-co"
     },
     {
-      "name": "City Cruises",
+      "name": "City Cruises Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/hornblower-cruises-events"
     },
     {
-      "name": "Cohera",
+      "name": "Cohera Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/csi-washington-dc"
     },
     {
-      "name": "Conrad Washington, DC",
+      "name": "Conrad Washington, DC Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/conrad-washington-dc"
     },
     {
-      "name": "Courtyard by Marriott Washington, DC—U.S. Capitol",
+      "name": "Courtyard by Marriott Washington, DC—U.S. Capitol Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/courtyard-marriott-washington-dc-us-capitol"
     },
     {
-      "name": "DC Bird Alliance",
+      "name": "DC Bird Alliance Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/dc-bird-alliance"
     },
     {
-      "name": "District Winery",
+      "name": "District Winery Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/district-winery"
     },
     {
-      "name": "Eaton Washington DC",
+      "name": "Eaton Washington DC Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/eaton-washington-dc"
     },
     {
-      "name": "Embassy Suites Washington, DC-Convention Center",
+      "name": "Embassy Suites Washington, DC-Convention Center Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/embassy-suites-washington-dc-convention-center"
     },
     {
-      "name": "Fairmont Washington, DC, Georgetown",
+      "name": "Fairmont Washington, DC, Georgetown Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/fairmont-washington-dc-georgetown"
     },
     {
-      "name": "Fish Shop",
+      "name": "Fish Shop Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/fish-shop"
     },
     {
-      "name": "Fogo de Chão",
+      "name": "Fogo de Chão Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/fogo-de-chao"
     },
     {
-      "name": "Founding Farmers",
-      "category": "Sustainability District member",
-      "website": "https://washington.org/meetings/find-dc-listings/founding-farmers"
-    },
-    {
-      "name": "Founding Farmers & Distillers",
+      "name": "Founding Farmers & Distillers Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/farmers-distillers"
     },
     {
-      "name": "Founding Farmers Fishers & Bakers",
+      "name": "Founding Farmers Fishers & Bakers Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/farmers-fishers-bakers"
     },
     {
-      "name": "Friends Meeting of Washington",
+      "name": "Founding Farmers Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/founding-farmers"
+    },
+    {
+      "name": "Friends Meeting of Washington | Meetings",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/friends-meeting-washington"
     },
     {
-      "name": "Grand Hyatt Washington",
+      "name": "Grand Hyatt Washington Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/grand-hyatt-washington"
     },
     {
-      "name": "Hilton Garden Inn Washington, DC—U.S. Capitol",
+      "name": "Hilton Garden Inn Washington, DC—U.S. Capitol Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/hilton-garden-inn-washington-dc-us-capitol"
     },
     {
-      "name": "Hilton Washington DC National Mall The Wharf",
+      "name": "Hilton Washington DC National Mall The Wharf Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/hilton-washington-dc-national-mall"
     },
     {
-      "name": "Hosts DC, a Host Global Member",
+      "name": "Hosts DC, a Host Global Member Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/hosts-dc-host-global-member"
     },
     {
-      "name": "Hotel Hive",
+      "name": "Hotel Hive Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/hotel-hive"
     },
     {
-      "name": "Hotel Madera",
+      "name": "Hotel Madera Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/hotel-madera"
     },
     {
-      "name": "Hyatt House Washington, D.C./The Wharf",
+      "name": "Hyatt House Washington, D.C./The Wharf Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/hyatt-house-washington-dcthe-wharf"
     },
     {
-      "name": "Hyatt Regency Crystal City at Reagan National Airport",
+      "name": "Hyatt Regency Crystal City at Reagan National Airport Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/hyatt-regency-crystal-city-reagan-national-airport"
     },
     {
-      "name": "Hyatt Regency Washington On Capitol Hill",
+      "name": "Hyatt Regency Washington On Capitol Hill Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/hyatt-regency-washington-capitol-hill"
     },
     {
-      "name": "Jo Malone London",
+      "name": "Jo Malone London Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/jo-malone-london"
     },
     {
-      "name": "JW Marriott Washington, DC",
+      "name": "JW Marriott Washington, DC Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/jw-marriott-washington-dc"
     },
     {
-      "name": "Kimpton George Hotel",
+      "name": "Kimpton George Hotel Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/kimpton-george-hotel"
     },
     {
-      "name": "Kimpton Hotel Monaco Washington DC",
+      "name": "Kimpton Hotel Monaco Washington DC Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/kimpton-hotel-monaco-washington-dc"
     },
     {
-      "name": "Linder Global Events",
+      "name": "Linder Global Events | Meetings",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/linder"
     },
     {
-      "name": "Lost Generation Brewing Company",
+      "name": "Lost Generation Brewing Company Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/lost-generation-brewing-company"
     },
     {
-      "name": "Lyle Hotel",
+      "name": "Lyle Hotel Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/lyle-hotel"
     },
     {
-      "name": "Marriott Marquis Washington, DC",
+      "name": "Marriott Marquis Washington, DC Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/marriott-marquis-washington-dc"
     },
     {
-      "name": "Merriweather Post Pavilion",
+      "name": "Merriweather Post Pavilion Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/merriweather-post-pavilion"
     },
     {
-      "name": "MGM National Harbor",
+      "name": "MGM National Harbor Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/mgm-national-harbor"
     },
     {
-      "name": "MGM National Harbor, The Casino",
+      "name": "MGM National Harbor, The Casino Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/mgm-national-harbor-casino"
     },
     {
-      "name": "National Children's Museum",
+      "name": "National Children's Museum Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/national-childrens-museum"
     },
     {
-      "name": "National Geographic Museum of Exploration",
+      "name": "National Geographic Museum of Exploration Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/national-geographic-museum"
     },
     {
-      "name": "National Press Club",
+      "name": "National Press Club Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/national-press-club"
     },
     {
-      "name": "Nationals Park",
+      "name": "Nationals Park Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/nationals-park"
     },
     {
-      "name": "Old Town Trolley Tours",
+      "name": "Old Town Trolley Tours Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/old-town-trolley-tours"
     },
     {
-      "name": "Omni Shoreham Hotel",
+      "name": "Omni Shoreham Hotel Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/omni-shoreham-hotel"
     },
     {
-      "name": "Park Hyatt Washington, DC",
+      "name": "Park Hyatt Washington, DC Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/park-hyatt-washington-dc"
     },
     {
-      "name": "PRA–Washington, D.C.",
+      "name": "PRA–Washington, D.C. Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/pra-washington-dc"
     },
     {
-      "name": "RASA Mount Vernon",
+      "name": "RASA Mount Vernon Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/rasa-mount-vernon"
     },
     {
-      "name": "Riggs Washington DC",
+      "name": "Riggs Washington DC Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/riggs-washington-dc"
     },
     {
-      "name": "Rocklands Barbeque and Grilling Company",
+      "name": "Rocklands Barbeque and Grilling Company Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/rocklands-barbeque-grilling-co-wisconsin-ave"
     },
     {
-      "name": "Root & Stem",
+      "name": "Root & Stem Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/root-stem"
     },
     {
-      "name": "Rosewood Washington, D.C.",
+      "name": "Rosewood Washington, D.C. Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/rosewood-washington-dc"
     },
     {
-      "name": "Royal Sonesta Washington DC Dupont Circle",
+      "name": "Royal Sonesta Washington DC Dupont Circle Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/royal-sonesta-washington-dc-dupont-circle"
     },
     {
-      "name": "Sofitel Washington DC Lafayette Square",
+      "name": "Sofitel Washington DC Lafayette Square Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/sofitel-washington-dc-lafayette-square"
     },
     {
-      "name": "Stratus Firm",
+      "name": "Stratus Firm Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/stratus-firm"
     },
     {
-      "name": "Swingers, the crazy golf club - Dupont Circle",
+      "name": "Swingers, the crazy golf club - Dupont Circle Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/swingers-crazy-golf-club"
     },
     {
-      "name": "Tanger National Harbor",
+      "name": "Tanger National Harbor Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/tanger-outlets-national-harbor"
     },
     {
-      "name": "The Anthem",
+      "name": "The Anthem Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/anthem"
     },
     {
-      "name": "The Catholic University of America Events & Conferences",
+      "name": "The Catholic University of America Events & Conferences | Meetings",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/catholic-university-america-conferences"
     },
     {
-      "name": "The Darcy Hotel",
+      "name": "The Darcy Hotel Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/darcy-hotel"
     },
     {
-      "name": "The Dupont Circle Hotel",
+      "name": "The Dupont Circle Hotel Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/dupont-circle-hotel"
     },
     {
-      "name": "The Howard Theatre",
+      "name": "The Howard Theatre Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/howard-theatre"
     },
     {
-      "name": "The Morrow Hotel Washington, DC Curio Collection by Hilton",
+      "name": "The Morrow Hotel Washington, DC Curio Collection by Hilton Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/morrow-hotel-washington-dc-curio-collection-hilton"
     },
     {
-      "name": "The Normandy Hotel",
+      "name": "The Normandy Hotel Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/normandy-hotel"
     },
     {
-      "name": "The Ritz-Carlton, Pentagon City",
+      "name": "The Ritz-Carlton, Pentagon City Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/ritz-carlton-pentagon-city"
     },
     {
-      "name": "The Ritz-Carlton, Washington, DC",
+      "name": "The Ritz-Carlton, Washington, DC Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/ritz-carlton-washington-dc"
     },
     {
-      "name": "The River Inn",
+      "name": "The River Inn Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/river-inn-modus-hotels"
     },
     {
-      "name": "The Royal Sonesta Washington DC Capitol Hill",
+      "name": "The Royal Sonesta Washington DC Capitol Hill Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/royal-sonesta-washington-dc-capitol-hill"
     },
     {
-      "name": "The Square",
+      "name": "The Square Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/square"
     },
     {
-      "name": "Tom's Watch Bar Navy Yard",
+      "name": "Tom's Watch Bar Navy Yard Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/toms-watch-bar-navy-yard"
     },
     {
-      "name": "TripZero: Housing for Sustainable Events",
+      "name": "TripZero: Housing for Sustainable Events | Meetings",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/tripzero"
     },
     {
-      "name": "Tudor Place Historic House & Garden",
+      "name": "Tudor Place Historic House & Garden Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/tudor-place-historic-house-garden"
     },
     {
-      "name": "USA Guided Tours",
+      "name": "USA Guided Tours Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/usa-guided-tours"
     },
     {
-      "name": "Walter E. Washington Convention Center",
+      "name": "Walter E. Washington Convention Center Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/walter-e-washington-convention-center"
     },
     {
-      "name": "Washington Hilton",
+      "name": "Washington Hilton Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/washington-hilton"
     },
     {
-      "name": "Washington Marriott Capitol Hill",
+      "name": "Washington Marriott Capitol Hill Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/washington-marriott-capitol-hill"
     },
     {
-      "name": "Well Dunn Catering",
+      "name": "Well Dunn Catering Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/well-dunn-catering"
     },
     {
-      "name": "Willard InterContinental Washington, D.C.",
+      "name": "Willard InterContinental Washington, D.C. Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/willard-intercontinental-washington"
     },
     {
-      "name": "Yours Truly DC, Vignette Collection",
+      "name": "Yours Truly DC, Vignette Collection Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/yours-truly-dc"
     }

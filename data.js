@@ -56,7 +56,7 @@ window.DASHBOARD_DATA = {
   growthTargetsTitle: "Growth Targets",
   growthTargets: [
     { label: "GDS-Index score", current: 59.76, target: 90 },
-    { label: "District members", current: 69, target: 100 },
+    { label: "District members", current: 91, target: 100 },
     { label: "DEI fellows", current: 0, target: 0 }
   ],
   events: [
@@ -66,6 +66,21 @@ window.DASHBOARD_DATA = {
   members: [
   
     {
+      "name": "11:Eleven Gallery Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/11eleven-gallery"
+    },
+    {
+      "name": "AC Hotel Washington DC Capitol Hill Navy Yard Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/ac-hotel-washington-dc-capitol-hill"
+    },
+    {
+      "name": "Access - Washington D.C. Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/access-dmc"
+    },
+    {
       "name": "AGU Conference Center Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/agu-conference-center"
@@ -74,6 +89,11 @@ window.DASHBOARD_DATA = {
       "name": "Ama Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/ama"
+    },
+    {
+      "name": "Ambar Capitol Hill Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/ambar-capitol-hill"
     },
     {
       "name": "Ambar-Shaw Meetings & Events",
@@ -131,6 +151,16 @@ window.DASHBOARD_DATA = {
       "website": "https://washington.org/meetings/find-dc-listings/hornblower-cruises-events"
     },
     {
+      "name": "Cohera Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/csi-washington-dc"
+    },
+    {
+      "name": "Conrad Washington, DC Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/conrad-washington-dc"
+    },
+    {
       "name": "Courtyard by Marriott Washington, DC—U.S. Capitol Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/courtyard-marriott-washington-dc-us-capitol"
@@ -176,6 +206,11 @@ window.DASHBOARD_DATA = {
       "website": "https://washington.org/meetings/find-dc-listings/farmers-distillers"
     },
     {
+      "name": "Founding Farmers Fishers & Bakers Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/farmers-fishers-bakers"
+    },
+    {
       "name": "Founding Farmers Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/founding-farmers"
@@ -186,14 +221,29 @@ window.DASHBOARD_DATA = {
       "website": "https://washington.org/meetings/find-dc-listings/friends-meeting-washington"
     },
     {
+      "name": "Grand Hyatt Washington Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/grand-hyatt-washington"
+    },
+    {
       "name": "Hilton Garden Inn Washington, DC—U.S. Capitol Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/hilton-garden-inn-washington-dc-us-capitol"
     },
     {
+      "name": "Hilton Washington DC National Mall The Wharf Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/hilton-washington-dc-national-mall"
+    },
+    {
       "name": "Hosts DC, a Host Global Member Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/hosts-dc-host-global-member"
+    },
+    {
+      "name": "Hotel Hive Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/hotel-hive"
     },
     {
       "name": "Hotel Madera Meetings & Events",
@@ -206,14 +256,34 @@ window.DASHBOARD_DATA = {
       "website": "https://washington.org/meetings/find-dc-listings/hyatt-house-washington-dcthe-wharf"
     },
     {
+      "name": "Hyatt Regency Crystal City at Reagan National Airport Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/hyatt-regency-crystal-city-reagan-national-airport"
+    },
+    {
       "name": "Hyatt Regency Washington On Capitol Hill Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/hyatt-regency-washington-capitol-hill"
     },
     {
+      "name": "Jo Malone London Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/jo-malone-london"
+    },
+    {
       "name": "JW Marriott Washington, DC Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/jw-marriott-washington-dc"
+    },
+    {
+      "name": "Kimpton George Hotel Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/kimpton-george-hotel"
+    },
+    {
+      "name": "Kimpton Hotel Monaco Washington DC Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/kimpton-hotel-monaco-washington-dc"
     },
     {
       "name": "Linder Global Events | Meetings",
@@ -236,6 +306,11 @@ window.DASHBOARD_DATA = {
       "website": "https://washington.org/meetings/find-dc-listings/marriott-marquis-washington-dc"
     },
     {
+      "name": "Merriweather Post Pavilion Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/merriweather-post-pavilion"
+    },
+    {
       "name": "MGM National Harbor Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/mgm-national-harbor"
@@ -244,6 +319,11 @@ window.DASHBOARD_DATA = {
       "name": "MGM National Harbor, The Casino Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/mgm-national-harbor-casino"
+    },
+    {
+      "name": "National Children's Museum Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/national-childrens-museum"
     },
     {
       "name": "National Geographic Museum of Exploration Meetings & Events",
@@ -276,9 +356,19 @@ window.DASHBOARD_DATA = {
       "website": "https://washington.org/meetings/find-dc-listings/park-hyatt-washington-dc"
     },
     {
+      "name": "PRA–Washington, D.C. Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/pra-washington-dc"
+    },
+    {
       "name": "RASA Mount Vernon Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/rasa-mount-vernon"
+    },
+    {
+      "name": "Riggs Washington DC Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/riggs-washington-dc"
     },
     {
       "name": "Rocklands Barbeque and Grilling Company Meetings & Events",
@@ -321,9 +411,19 @@ window.DASHBOARD_DATA = {
       "website": "https://washington.org/meetings/find-dc-listings/tanger-outlets-national-harbor"
     },
     {
+      "name": "The Anthem Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/anthem"
+    },
+    {
       "name": "The Catholic University of America Events & Conferences | Meetings",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/catholic-university-america-conferences"
+    },
+    {
+      "name": "The Darcy Hotel Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/darcy-hotel"
     },
     {
       "name": "The Dupont Circle Hotel Meetings & Events",
@@ -406,9 +506,19 @@ window.DASHBOARD_DATA = {
       "website": "https://washington.org/meetings/find-dc-listings/washington-marriott-capitol-hill"
     },
     {
+      "name": "Well Dunn Catering Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/well-dunn-catering"
+    },
+    {
       "name": "Willard InterContinental Washington, D.C. Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/willard-intercontinental-washington"
+    },
+    {
+      "name": "Yours Truly DC, Vignette Collection Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/yours-truly-dc"
     }
   
   ],

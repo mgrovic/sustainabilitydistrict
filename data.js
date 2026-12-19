@@ -56,7 +56,7 @@ window.DASHBOARD_DATA = {
   growthTargetsTitle: "Growth Targets",
   growthTargets: [
     { label: "GDS-Index score", current: 59.76, target: 90 },
-    { label: "District members", current: 91, target: 100 },
+    { label: "District members", current: 90, target: 100 },
     { label: "DEI fellows", current: 0, target: 0 }
   ],
   events: [
@@ -94,11 +94,6 @@ window.DASHBOARD_DATA = {
       "name": "Ambar Capitol Hill Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/ambar-capitol-hill"
-    },
-    {
-      "name": "Ambar-Shaw Meetings & Events",
-      "category": "Sustainability District member",
-      "website": "https://washington.org/meetings/find-dc-listings/ambar-shaw"
     },
     {
       "name": "American Executive Transportation Meetings & Events",

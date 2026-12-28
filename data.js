@@ -56,7 +56,7 @@ window.DASHBOARD_DATA = {
   growthTargetsTitle: "Growth Targets",
   growthTargets: [
     { label: "GDS-Index score", current: 59.76, target: 90 },
-    { label: "District members", current: 90, target: 100 },
+    { label: "District members", current: 82, target: 100 },
     { label: "DEI fellows", current: 0, target: 0 }
   ],
   events: [
@@ -69,11 +69,6 @@ window.DASHBOARD_DATA = {
       "name": "11:Eleven Gallery Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/11eleven-gallery"
-    },
-    {
-      "name": "AC Hotel Washington DC Capitol Hill Navy Yard Meetings & Events",
-      "category": "Sustainability District member",
-      "website": "https://washington.org/meetings/find-dc-listings/ac-hotel-washington-dc-capitol-hill"
     },
     {
       "name": "Access - Washington D.C. Meetings & Events",
@@ -241,11 +236,6 @@ window.DASHBOARD_DATA = {
       "website": "https://washington.org/meetings/find-dc-listings/hotel-hive"
     },
     {
-      "name": "Hotel Madera Meetings & Events",
-      "category": "Sustainability District member",
-      "website": "https://washington.org/meetings/find-dc-listings/hotel-madera"
-    },
-    {
       "name": "Hyatt House Washington, D.C./The Wharf Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/hyatt-house-washington-dcthe-wharf"
@@ -281,24 +271,9 @@ window.DASHBOARD_DATA = {
       "website": "https://washington.org/meetings/find-dc-listings/kimpton-hotel-monaco-washington-dc"
     },
     {
-      "name": "Linder Global Events | Meetings",
-      "category": "Sustainability District member",
-      "website": "https://washington.org/meetings/find-dc-listings/linder"
-    },
-    {
-      "name": "Lost Generation Brewing Company Meetings & Events",
-      "category": "Sustainability District member",
-      "website": "https://washington.org/meetings/find-dc-listings/lost-generation-brewing-company"
-    },
-    {
       "name": "Lyle Hotel Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/lyle-hotel"
-    },
-    {
-      "name": "Marriott Marquis Washington, DC Meetings & Events",
-      "category": "Sustainability District member",
-      "website": "https://washington.org/meetings/find-dc-listings/marriott-marquis-washington-dc"
     },
     {
       "name": "Merriweather Post Pavilion Meetings & Events",
@@ -309,11 +284,6 @@ window.DASHBOARD_DATA = {
       "name": "MGM National Harbor Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/mgm-national-harbor"
-    },
-    {
-      "name": "MGM National Harbor, The Casino Meetings & Events",
-      "category": "Sustainability District member",
-      "website": "https://washington.org/meetings/find-dc-listings/mgm-national-harbor-casino"
     },
     {
       "name": "National Children's Museum Meetings & Events",
@@ -406,11 +376,6 @@ window.DASHBOARD_DATA = {
       "website": "https://washington.org/meetings/find-dc-listings/tanger-outlets-national-harbor"
     },
     {
-      "name": "The Anthem Meetings & Events",
-      "category": "Sustainability District member",
-      "website": "https://washington.org/meetings/find-dc-listings/anthem"
-    },
-    {
       "name": "The Catholic University of America Events & Conferences | Meetings",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/catholic-university-america-conferences"
@@ -444,11 +409,6 @@ window.DASHBOARD_DATA = {
       "name": "The Ritz-Carlton, Pentagon City Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/ritz-carlton-pentagon-city"
-    },
-    {
-      "name": "The Ritz-Carlton, Washington, DC Meetings & Events",
-      "category": "Sustainability District member",
-      "website": "https://washington.org/meetings/find-dc-listings/ritz-carlton-washington-dc"
     },
     {
       "name": "The River Inn Meetings & Events",

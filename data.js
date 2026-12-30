@@ -56,7 +56,7 @@ window.DASHBOARD_DATA = {
   growthTargetsTitle: "Growth Targets",
   growthTargets: [
     { label: "GDS-Index score", current: 59.76, target: 90 },
-    { label: "District members", current: 82, target: 100 },
+    { label: "District members", current: 90, target: 100 },
     { label: "DEI fellows", current: 0, target: 0 }
   ],
   events: [
@@ -65,6 +65,11 @@ window.DASHBOARD_DATA = {
   ],
   members: [
   
+    {
+      "name": "11:Eleven Gallery Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/11eleven-gallery"
+    },
     {
       "name": "AC Hotel Washington DC Capitol Hill Navy Yard Meetings & Events",
       "category": "Sustainability District member",
@@ -176,6 +181,11 @@ window.DASHBOARD_DATA = {
       "website": "https://washington.org/meetings/find-dc-listings/embassy-suites-washington-dc-convention-center"
     },
     {
+      "name": "Fairmont Washington, DC, Georgetown Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/fairmont-washington-dc-georgetown"
+    },
+    {
       "name": "Fish Shop Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/fish-shop"
@@ -189,6 +199,11 @@ window.DASHBOARD_DATA = {
       "name": "Founding Farmers & Distillers Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/farmers-distillers"
+    },
+    {
+      "name": "Founding Farmers Fishers & Bakers Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/farmers-fishers-bakers"
     },
     {
       "name": "Founding Farmers Meetings & Events",
@@ -331,6 +346,11 @@ window.DASHBOARD_DATA = {
       "website": "https://washington.org/meetings/find-dc-listings/omni-shoreham-hotel"
     },
     {
+      "name": "Park Hyatt Washington, DC Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/park-hyatt-washington-dc"
+    },
+    {
       "name": "PRA–Washington, D.C. Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/pra-washington-dc"
@@ -351,6 +371,16 @@ window.DASHBOARD_DATA = {
       "website": "https://washington.org/meetings/find-dc-listings/rocklands-barbeque-grilling-co-wisconsin-ave"
     },
     {
+      "name": "Root & Stem Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/root-stem"
+    },
+    {
+      "name": "Rosewood Washington, D.C. Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/rosewood-washington-dc"
+    },
+    {
       "name": "Royal Sonesta Washington DC Dupont Circle Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/royal-sonesta-washington-dc-dupont-circle"
@@ -359,6 +389,11 @@ window.DASHBOARD_DATA = {
       "name": "Sofitel Washington DC Lafayette Square Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/sofitel-washington-dc-lafayette-square"
+    },
+    {
+      "name": "Stratus Firm Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/stratus-firm"
     },
     {
       "name": "Swingers, the crazy golf club - Dupont Circle Meetings & Events",
@@ -394,6 +429,11 @@ window.DASHBOARD_DATA = {
       "name": "The Howard Theatre Meetings & Events",
       "category": "Sustainability District member",
       "website": "https://washington.org/meetings/find-dc-listings/howard-theatre"
+    },
+    {
+      "name": "The Morrow Hotel Washington, DC Curio Collection by Hilton Meetings & Events",
+      "category": "Sustainability District member",
+      "website": "https://washington.org/meetings/find-dc-listings/morrow-hotel-washington-dc-curio-collection-hilton"
     },
     {
       "name": "The Normandy Hotel Meetings & Events",
